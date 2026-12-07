@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" width="480" height="560" role="img" aria-label="Imagen provisional del Sensei del dojo">
+  <defs>
+    <linearGradient id="portraitBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8F9FA" />
+      <stop offset="100%" stop-color="#E9ECEF" />
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="560" rx="14" fill="url(#portraitBg)" />
+  <rect x="18" y="18" width="444" height="524" rx="10" fill="none" stroke="#111318" stroke-opacity="0.1" stroke-width="1.5" />
+
+  <!-- Círculo rojo de fondo estilo sello japonés -->
+  <circle cx="240" cy="220" r="120" fill="#C8102E" fill-opacity="0.1" />
+  <circle cx="240" cy="220" r="96" fill="none" stroke="#C8102E" stroke-opacity="0.35" stroke-width="2" />
+
+  <!-- Silueta formal del Sensei en karategi -->
+  <g fill="#111318">
+    <!-- Cabeza -->
+    <circle cx="240" cy="182" r="46" />
+    <!-- Hombros y torso -->
+    <path d="M126 420 C130 308 176 266 240 266 C304 266 350 308 354 420 Z" />
+  </g>
+
+  <!-- Solapas blancas del karategi -->
+  <polygon points="212,268 240,350 268,268 250,266 240,308 230,266" fill="#FFFFFF" />
+  <!-- Cinta negra -->
+  <rect x="148" y="388" width="184" height="16" rx="3" fill="#C8102E" />
+  <rect x="226" y="386" width="28" height="20" rx="3" fill="#111318" />
+
+  <!-- Sello hanko decorativo -->
+  <rect x="382" y="42" width="44" height="44" rx="6" fill="none" stroke="#C8102E" stroke-width="2.5" />
+  <line x1="404" y1="50" x2="404" y2="78" stroke="#C8102E" stroke-width="2.5" />
+  <line x1="392" y1="64" x2="416" y2="64" stroke="#C8102E" stroke-width="2.5" />
+
+  <!-- Pie informativo -->
+  <rect x="64" y="458" width="352" height="48" rx="8" fill="#111318" />
+  <text x="240" y="487" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" letter-spacing="1.5">
+    SENSEI DEL DOJO • FOTO PROVISIONAL
+  </text>
+</svg>

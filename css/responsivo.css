@@ -1,0 +1,151 @@
+/* ==========================================================================
+   DISEÑO RESPONSIVO (TABLETS Y MÓVILES)
+   ========================================================================== */
+
+@media (max-width: 992px) {
+  .hero__grid,
+  .tradicion__grid,
+  .contacto__grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .hero {
+    padding: 3.5rem 0;
+  }
+
+  .sensei-card {
+    grid-template-columns: 260px 1fr;
+  }
+
+  .plantilla-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 820px) {
+  .btn-hamburguesa {
+    display: flex;
+  }
+
+  .navbar__menu {
+    position: fixed;
+    top: var(--altura-navbar);
+    left: 0;
+    right: 0;
+    background-color: var(--color-blanco);
+    border-bottom: 1px solid var(--color-borde);
+    box-shadow: var(--sombra-media);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1.5rem;
+    gap: 1.25rem;
+    transform: translateY(-120%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+
+  .navbar__menu.abierto {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .navbar__enlaces {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
+
+  .navbar__enlace {
+    width: 100%;
+    padding: 0.45rem 0;
+    font-size: 1.02rem;
+  }
+
+  .btn--navbar {
+    width: 100%;
+  }
+
+  .sensei-card {
+    grid-template-columns: 1fr;
+  }
+
+  .sensei-card__imagen {
+    max-height: 360px;
+  }
+
+  .sensei-card__contenido {
+    padding: 1.75rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .seccion {
+    padding: 3.25rem 0;
+  }
+
+  .tradicion__pilares,
+  .plantilla-grid,
+  .footer__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dojo-kun {
+    padding: 1.4rem;
+  }
+
+  /* Tabla responsiva en tarjetas */
+  .tabla-horarios thead {
+    display: none;
+  }
+
+  .tabla-horarios,
+  .tabla-horarios tbody,
+  .tabla-horarios tr,
+  .tabla-horarios td {
+    display: block;
+    width: 100%;
+  }
+
+  .tabla-horarios tr {
+    border-bottom: 1px solid var(--color-borde);
+    padding: 0.85rem 1rem;
+  }
+
+  .tabla-horarios tr:last-child {
+    border-bottom: none;
+  }
+
+  .tabla-horarios td {
+    border-bottom: none;
+    padding: 0.35rem 0;
+  }
+
+  .sesion-hora {
+    min-width: auto;
+  }
+
+  .hero__acciones {
+    flex-direction: column;
+  }
+
+  .hero__acciones .btn {
+    width: 100%;
+  }
+
+  .btn-whatsapp-flotante {
+    right: 1rem;
+    bottom: 1rem;
+    padding: 0.72rem 1rem;
+  }
+
+  .btn-whatsapp-flotante__texto {
+    display: none;
+  }
+}

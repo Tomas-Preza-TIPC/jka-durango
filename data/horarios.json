@@ -1,0 +1,67 @@
+{
+  "actualizado": "2026",
+  "notaGeneral": "Se recomienda presentarse 10 minutos antes del inicio de cada clase con karategi limpio y actitud de respeto.",
+  "bloques": [
+    {
+      "id": "lmv",
+      "dias": "Lunes, Miércoles y Viernes",
+      "diasSemana": [1, 3, 5],
+      "estadoBase": "regular",
+      "sesiones": [
+        {
+          "hora": "5:00 PM - 6:00 PM",
+          "categoria": "Niños",
+          "descripcion": "Coordinación motriz, disciplina, bases de kihon y valores."
+        },
+        {
+          "hora": "6:00 PM - 7:00 PM",
+          "categoria": "Jóvenes y Adultos",
+          "descripcion": "Entrenamiento técnico tradicional: kihon, kata y kumite."
+        },
+        {
+          "hora": "8:00 PM - 9:00 PM",
+          "categoria": "Jóvenes y Adultos",
+          "descripcion": "Sesión nocturna integral para principiantes e intermedios."
+        }
+      ],
+      "nota": null
+    },
+    {
+      "id": "mj",
+      "dias": "Martes y Jueves",
+      "diasSemana": [2, 4],
+      "estadoBase": "libre",
+      "sesiones": [
+        {
+          "hora": "7:00 PM - 8:00 PM",
+          "categoria": "Entrenamiento Libre",
+          "descripcion": "Práctica autónoma supervisada, acondicionamiento físico y repaso de katas."
+        }
+      ],
+      "nota": null
+    },
+    {
+      "id": "sabado",
+      "dias": "Sábados",
+      "diasSemana": [6],
+      "estadoBase": "descanso",
+      "sesiones": [],
+      "nota": "Sin entrenamiento regular."
+    },
+    {
+      "id": "domingo",
+      "dias": "Domingos",
+      "diasSemana": [0],
+      "estadoBase": "avanzados",
+      "siempreActivo": true,
+      "sesiones": [
+        {
+          "hora": "10:00 AM - 11:00 AM",
+          "categoria": "Cintos Avanzados",
+          "descripcion": "Perfeccionamiento técnico, bunkai y katas superiores."
+        }
+      ],
+      "nota": "Las clases dominicales de cintos avanzados no se suspenden en días festivos ni vacaciones."
+    }
+  ]
+}

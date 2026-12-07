@@ -1,0 +1,42 @@
+{
+  "anio": 2026,
+  "reglaDominical": "Las clases dominicales de 10:00 AM a 11:00 AM (Cintos Avanzados) NO se suspenden en días inhábiles ni en periodos vacacionales.",
+  "puentes_dias_inhabiles": [
+    {
+      "fecha": "2026-01-01",
+      "motivo": "Año Nuevo"
+    },
+    {
+      "fecha": "2026-02-02",
+      "motivo": "Puente oficial — Día de la Constitución Mexicana"
+    },
+    {
+      "fecha": "2026-03-16",
+      "motivo": "Puente oficial — Natalicio de Benito Juárez"
+    },
+    {
+      "fecha": "2026-05-01",
+      "motivo": "Día del Trabajo"
+    },
+    {
+      "fecha": "2026-09-16",
+      "motivo": "Día de la Independencia de México"
+    },
+    {
+      "fecha": "2026-11-16",
+      "motivo": "Puente oficial — Aniversario de la Revolución Mexicana"
+    }
+  ],
+  "periodos_vacacionales": [
+    {
+      "inicio": "2026-03-30",
+      "fin": "2026-04-04",
+      "motivo": "Semana Mayor de Semana Santa (lunes a sábado)"
+    },
+    {
+      "inicio": "2026-12-18",
+      "fin": "2026-12-31",
+      "motivo": "Periodo vacacional de fin de año (últimas dos semanas de diciembre)"
+    }
+  ]
+}

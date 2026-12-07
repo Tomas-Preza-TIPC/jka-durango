@@ -1,0 +1,60 @@
+/* ==========================================================================
+   VARIABLES CSS GLOBALES - KARATE-DO TRADICIONAL SHOTOKAN DURANGO
+   Paleta tradicional japonesa y tokens de diseño
+   ========================================================================== */
+
+:root {
+  /* Paleta principal */
+  --color-blanco: #FFFFFF;
+  --color-gris-claro: #F8F9FA;
+  --color-carbon: #111318;
+  --color-rojo: #C8102E;
+  --color-rojo-oscuro: #A00C24;
+  --color-rojo-suave: rgba(200, 16, 46, 0.08);
+
+  /* Textos y bordes */
+  --color-texto-principal: #111318;
+  --color-texto-secundario: #4B5563;
+  --color-texto-claro: #E5E7EB;
+  --color-texto-hero-sub: #D1D5DB;
+  --color-borde: #E5E7EB;
+  --color-borde-oscuro: rgba(255, 255, 255, 0.14);
+
+  /* Estados del indicador de horarios */
+  --estado-normal-bg: #ECFDF5;
+  --estado-normal-borde: #A7F3D0;
+  --estado-normal-texto: #065F46;
+
+  --estado-inhabil-bg: #FFFBEB;
+  --estado-inhabil-borde: #FDE68A;
+  --estado-inhabil-texto: #92400E;
+
+  --estado-vacaciones-bg: #FEF2F2;
+  --estado-vacaciones-borde: #FECACA;
+  --estado-vacaciones-texto: #991B1B;
+
+  /* Tipografía */
+  --fuente-principal: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+  /* Espaciados */
+  --espacio-xs: 0.5rem;
+  --espacio-sm: 1rem;
+  --espacio-md: 1.5rem;
+  --espacio-lg: 2.5rem;
+  --espacio-xl: 4.5rem;
+
+  /* Contenedor y radios */
+  --ancho-maximo: 1180px;
+  --radio-sm: 6px;
+  --radio-md: 12px;
+  --radio-lg: 16px;
+  --altura-navbar: 76px;
+
+  /* Sombras */
+  --sombra-suave: 0 4px 20px rgba(17, 19, 24, 0.06);
+  --sombra-media: 0 12px 32px rgba(17, 19, 24, 0.1);
+  --sombra-flotante: 0 8px 24px rgba(17, 19, 24, 0.24);
+
+  /* Transiciones */
+  --transicion-base: 0.22s ease;
+}

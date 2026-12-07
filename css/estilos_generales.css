@@ -1,0 +1,920 @@
+/* ==========================================================================
+   ESTILOS GENERALES Y LAYOUT MODULAR
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--altura-navbar);
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--fuente-principal);
+  color: var(--color-texto-principal);
+  background-color: var(--color-blanco);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: var(--ancho-maximo);
+  margin: 0 auto;
+  padding: 0 var(--espacio-md);
+}
+
+/* Secciones alternadas */
+.seccion {
+  padding: var(--espacio-xl) 0;
+}
+
+.seccion--blanca {
+  background-color: var(--color-blanco);
+}
+
+.seccion--gris {
+  background-color: var(--color-gris-claro);
+  border-top: 1px solid var(--color-borde);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.seccion--oscura {
+  background-color: var(--color-carbon);
+  color: var(--color-blanco);
+}
+
+/* Encabezados de sección */
+.seccion__encabezado {
+  margin-bottom: var(--espacio-lg);
+}
+
+.seccion__encabezado--centrado {
+  text-align: center;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.etiqueta-seccion {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-rojo);
+  margin-bottom: 0.55rem;
+}
+
+.seccion__titulo {
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--color-carbon);
+  margin-bottom: 0.75rem;
+}
+
+.seccion__descripcion {
+  color: var(--color-texto-secundario);
+  font-size: 1.05rem;
+}
+
+/* ==========================================================================
+   NAVBAR FIJO
+   ========================================================================== */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: var(--altura-navbar);
+  background-color: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-borde);
+  transition: box-shadow var(--transicion-base);
+}
+
+.navbar.navbar--con-sombra {
+  box-shadow: var(--sombra-suave);
+}
+
+.navbar__contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  gap: 1.25rem;
+}
+
+.navbar__marca {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.navbar__logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+}
+
+.navbar__nombre {
+  font-size: 0.96rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--color-carbon);
+  letter-spacing: -0.01em;
+}
+
+.navbar__subnombre {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--color-rojo);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.navbar__menu {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navbar__enlaces {
+  display: flex;
+  align-items: center;
+  gap: 1.35rem;
+}
+
+.navbar__enlace {
+  position: relative;
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--color-texto-secundario);
+  padding: 0.35rem 0;
+  transition: color var(--transicion-base);
+}
+
+.navbar__enlace::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background-color: var(--color-rojo);
+  transition: width var(--transicion-base);
+}
+
+.navbar__enlace:hover,
+.navbar__enlace.activo {
+  color: var(--color-carbon);
+}
+
+.navbar__enlace.activo::after,
+.navbar__enlace:hover::after {
+  width: 100%;
+}
+
+/* ==========================================================================
+   HERO OSCURO
+   ========================================================================== */
+
+.hero {
+  background-color: var(--color-carbon);
+  color: var(--color-blanco);
+  padding: 4.5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  align-items: center;
+  gap: 3rem;
+}
+
+.hero__etiqueta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-blanco);
+  background-color: rgba(200, 16, 46, 0.22);
+  border: 1px solid rgba(200, 16, 46, 0.55);
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  margin-bottom: 1.35rem;
+}
+
+.hero__titulo {
+  font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  margin-bottom: 1.25rem;
+}
+
+.hero__subtitulo {
+  font-size: 1.08rem;
+  color: var(--color-texto-hero-sub);
+  max-width: 56ch;
+  margin-bottom: 2rem;
+}
+
+.hero__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.hero__media {
+  position: relative;
+}
+
+.hero__imagen {
+  width: 100%;
+  border-radius: var(--radio-lg);
+  border: 1px solid var(--color-borde-oscuro);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+/* ==========================================================================
+   TRADICIÓN Y DOJO KUN
+   ========================================================================== */
+
+.tradicion__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.tradicion__texto p {
+  color: var(--color-texto-secundario);
+  margin-bottom: 1.1rem;
+  font-size: 1.02rem;
+}
+
+.tradicion__pilares {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.75rem;
+}
+
+.pilar {
+  padding: 1rem;
+  background-color: var(--color-gris-claro);
+  border: 1px solid var(--color-borde);
+  border-top: 3px solid var(--color-rojo);
+  border-radius: var(--radio-sm);
+}
+
+.pilar__titulo {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--color-carbon);
+  margin-bottom: 0.25rem;
+}
+
+.pilar__desc {
+  font-size: 0.84rem;
+  color: var(--color-texto-secundario);
+  line-height: 1.45;
+}
+
+/* Tarjeta Dojo Kun */
+.dojo-kun {
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-top: 4px solid var(--color-carbon);
+  border-radius: var(--radio-md);
+  padding: 2rem;
+  box-shadow: var(--sombra-suave);
+}
+
+.dojo-kun__cabecera {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--color-borde);
+  padding-bottom: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.dojo-kun__titulo {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--color-carbon);
+}
+
+.dojo-kun__kanji {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-rojo);
+}
+
+.dojo-kun__lista {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.dojo-kun__item {
+  display: flex;
+  gap: 0.95rem;
+  align-items: flex-start;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px dashed var(--color-borde);
+}
+
+.dojo-kun__item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.dojo-kun__numero {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background-color: var(--color-carbon);
+  color: var(--color-blanco);
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-top: 0.1rem;
+}
+
+.dojo-kun__principio {
+  font-weight: 700;
+  color: var(--color-carbon);
+  font-size: 0.98rem;
+  margin-bottom: 0.15rem;
+}
+
+.dojo-kun__detalle {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--color-rojo);
+}
+
+/* ==========================================================================
+   INSTRUCTORES (TARJETA HORIZONTAL DE SENSEI)
+   ========================================================================== */
+
+.sensei-card {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-lg);
+  overflow: hidden;
+  box-shadow: var(--sombra-suave);
+}
+
+.sensei-card__media {
+  background-color: var(--color-gris-claro);
+  display: flex;
+  align-items: stretch;
+}
+
+.sensei-card__imagen {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  object-fit: cover;
+}
+
+.sensei-card__contenido {
+  padding: 2.25rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.sensei-card__rol {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-rojo);
+  margin-bottom: 0.4rem;
+}
+
+.sensei-card__nombre {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: var(--color-carbon);
+  margin-bottom: 0.5rem;
+}
+
+.sensei-card__grado {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: var(--color-carbon);
+  color: var(--color-blanco);
+  font-size: 0.84rem;
+  font-weight: 600;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radio-sm);
+  margin-bottom: 1.25rem;
+}
+
+.sensei-card__semblanza {
+  color: var(--color-texto-secundario);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* ==========================================================================
+   HORARIOS Y ESTATUS DEL DÍA
+   ========================================================================== */
+
+.estatus-dia {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radio-md);
+  border: 1px solid var(--color-borde);
+  margin-bottom: 1.75rem;
+  transition: all var(--transicion-base);
+}
+
+.estatus-dia--normal {
+  background-color: var(--estado-normal-bg);
+  border-color: var(--estado-normal-borde);
+  color: var(--estado-normal-texto);
+}
+
+.estatus-dia--inhabil {
+  background-color: var(--estado-inhabil-bg);
+  border-color: var(--estado-inhabil-borde);
+  color: var(--estado-inhabil-texto);
+}
+
+.estatus-dia--vacaciones {
+  background-color: var(--estado-vacaciones-bg);
+  border-color: var(--estado-vacaciones-borde);
+  color: var(--estado-vacaciones-texto);
+}
+
+.estatus-dia__cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.estatus-dia__titulo {
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.estatus-dia__fecha {
+  font-size: 0.88rem;
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+.estatus-dia__detalle {
+  font-size: 0.95rem;
+}
+
+.estatus-dia__nota-domingo {
+  font-size: 0.92rem;
+  font-weight: 700;
+  padding-top: 0.45rem;
+  border-top: 1px solid rgba(17, 19, 24, 0.12);
+}
+
+/* Tabla de horarios */
+.tabla-horarios-wrapper {
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-md);
+  overflow: hidden;
+  box-shadow: var(--sombra-suave);
+}
+
+.tabla-horarios {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.tabla-horarios thead {
+  background-color: var(--color-carbon);
+  color: var(--color-blanco);
+}
+
+.tabla-horarios th {
+  padding: 1rem 1.35rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.tabla-horarios td {
+  padding: 1.15rem 1.35rem;
+  border-bottom: 1px solid var(--color-borde);
+  vertical-align: top;
+}
+
+.tabla-horarios tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tabla-horarios tbody tr.fila-hoy {
+  background-color: rgba(200, 16, 46, 0.04);
+}
+
+.tabla-horarios tbody tr.fila-domingo {
+  background-color: #FFFDF7;
+}
+
+.dia-nombre {
+  font-weight: 800;
+  color: var(--color-carbon);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.badge-hoy {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background-color: var(--color-rojo);
+  color: var(--color-blanco);
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+}
+
+.sesiones-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.sesion-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem 0.9rem;
+}
+
+.sesion-hora {
+  font-weight: 700;
+  color: var(--color-carbon);
+  min-width: 155px;
+}
+
+.sesion-categoria {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 0.18rem 0.6rem;
+  border-radius: 999px;
+  background-color: var(--color-gris-claro);
+  border: 1px solid var(--color-borde);
+  color: var(--color-carbon);
+}
+
+.sesion-categoria--avanzados {
+  background-color: var(--color-rojo-suave);
+  border-color: rgba(200, 16, 46, 0.3);
+  color: var(--color-rojo);
+}
+
+.sesion-desc {
+  font-size: 0.88rem;
+  color: var(--color-texto-secundario);
+  width: 100%;
+}
+
+.nota-domingo {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--color-rojo);
+}
+
+.sin-entrenamiento {
+  color: var(--color-texto-secundario);
+  font-style: italic;
+}
+
+.horarios__pie {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--color-texto-secundario);
+}
+
+/* ==========================================================================
+   UBICACIÓN Y CONTACTO
+   ========================================================================== */
+
+.contacto__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: stretch;
+}
+
+.ubicacion-card,
+.formulario-card {
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-md);
+  padding: 2rem;
+  box-shadow: var(--sombra-suave);
+}
+
+.mapa-marco {
+  width: 100%;
+  height: 250px;
+  border-radius: var(--radio-sm);
+  overflow: hidden;
+  border: 1px solid var(--color-borde);
+  background-color: var(--color-gris-claro);
+  margin-bottom: 1.5rem;
+}
+
+.mapa-marco iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.datos-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.dato-item__etiqueta {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-rojo);
+  margin-bottom: 0.15rem;
+}
+
+.dato-item__valor {
+  color: var(--color-carbon);
+  font-weight: 600;
+  font-size: 0.96rem;
+}
+
+.formulario-card__titulo {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--color-carbon);
+  margin-bottom: 0.4rem;
+}
+
+.formulario-card__sub {
+  font-size: 0.94rem;
+  color: var(--color-texto-secundario);
+  margin-bottom: 1.5rem;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.campo label {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-carbon);
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  width: 100%;
+  padding: 0.78rem 0.95rem;
+  font-family: inherit;
+  font-size: 0.96rem;
+  color: var(--color-carbon);
+  background-color: var(--color-gris-claro);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-sm);
+  transition: border-color var(--transicion-base), background-color var(--transicion-base);
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+  outline: none;
+  background-color: var(--color-blanco);
+  border-color: var(--color-rojo);
+}
+
+.formulario__feedback {
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radio-sm);
+  display: none;
+}
+
+.formulario__feedback.visible {
+  display: block;
+}
+
+.formulario__feedback--ok {
+  background-color: var(--estado-normal-bg);
+  color: var(--estado-normal-texto);
+  border: 1px solid var(--estado-normal-borde);
+}
+
+.formulario__feedback--error {
+  background-color: var(--estado-vacaciones-bg);
+  color: var(--estado-vacaciones-texto);
+  border: 1px solid var(--estado-vacaciones-borde);
+}
+
+/* ==========================================================================
+   PÁGINAS INTERNAS ESCALABLES (/html5/)
+   ========================================================================== */
+
+.page-hero {
+  background-color: var(--color-carbon);
+  color: var(--color-blanco);
+  padding: 3.5rem 0;
+}
+
+.page-hero__titulo {
+  font-size: clamp(1.85rem, 3.5vw, 2.6rem);
+  font-weight: 800;
+  margin-bottom: 0.6rem;
+}
+
+.page-hero__subtitulo {
+  color: var(--color-texto-hero-sub);
+  max-width: 65ch;
+}
+
+.plantilla-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.plantilla-card {
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-top: 3px solid var(--color-rojo);
+  border-radius: var(--radio-md);
+  padding: 1.75rem;
+  box-shadow: var(--sombra-suave);
+}
+
+.plantilla-card__etiqueta {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-rojo);
+  margin-bottom: 0.45rem;
+}
+
+.plantilla-card__titulo {
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--color-carbon);
+  margin-bottom: 0.6rem;
+}
+
+.plantilla-card p {
+  font-size: 0.94rem;
+  color: var(--color-texto-secundario);
+}
+
+/* ==========================================================================
+   FOOTER OSCURO
+   ========================================================================== */
+
+.footer {
+  background-color: var(--color-carbon);
+  color: var(--color-texto-claro);
+  padding: 3.5rem 0 2rem;
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--color-borde-oscuro);
+}
+
+.footer__marca {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.footer__titulo {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-blanco);
+}
+
+.footer__desc {
+  font-size: 0.92rem;
+  color: #9CA3AF;
+  max-width: 42ch;
+}
+
+.footer__col-titulo {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-blanco);
+  margin-bottom: 1rem;
+}
+
+.footer__enlaces {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer__enlace {
+  font-size: 0.92rem;
+  color: #9CA3AF;
+  transition: color var(--transicion-base);
+}
+
+.footer__enlace:hover {
+  color: var(--color-blanco);
+}
+
+.footer__base {
+  padding-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: #9CA3AF;
+}

@@ -1,0 +1,56 @@
+{
+  "nombreDojo": "Karate-Do Tradicional Shotokan Durango",
+  "nombreCorto": "Shotokan Durango",
+  "etiquetaHero": "DURANGO, MÉXICO • ARTES MARCIALES",
+  "tituloHero": "Karate-Do Tradicional Shotokan en Durango",
+  "subtituloHero": "Formación física, disciplina mental y valores tradicionales japoneses para niños, jóvenes y adultos a través de la práctica auténtica del Karate-Do Shotokan.",
+  "ubicacion": {
+    "ciudad": "Durango",
+    "estado": "Durango",
+    "pais": "México",
+    "direccion": "Zona Centro, Durango, Dgo., México (Dirección editable en config_dojo.json)",
+    "referencia": "A unos minutos del Centro Histórico de Victoria de Durango.",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Victoria+de+Durango,+Durango,+Mexico",
+    "mapaEmbed": "https://www.openstreetmap.org/export/embed.html?bbox=-104.6900%2C24.0050%2C-104.6300%2C24.0450&layer=mapnik"
+  },
+  "contacto": {
+    "whatsapp": "5216180000000",
+    "telefonoVisible": "+52 (618) 000 0000",
+    "correo": "contacto@shotokandurango.example",
+    "horarioAtencion": "Lunes a Viernes de 5:00 PM a 9:00 PM"
+  },
+  "sensei": {
+    "titulo": "Sensei del dojo",
+    "nombre": "Instructor Principal (Editable)",
+    "grado": "Cinta Negra • Grado Dan (Editable)",
+    "imagen": "./assets/img/sensei_dojo.svg",
+    "semblanza": "Dedicado a la enseñanza rigurosa y respetuosa del Karate-Do Tradicional Shotokan en Durango. Su práctica se enfoca en el perfeccionamiento técnico del kihon, la profundidad del kata y el control del kumite, promoviendo la formación integral del carácter dentro y fuera del tatami."
+  },
+  "dojoKun": [
+    {
+      "numero": "01",
+      "principio": "Esforzarse por la formación del carácter.",
+      "detalle": "Jinkaku kansei ni tsutomuru koto • Disciplina, templanza y rectitud diaria."
+    },
+    {
+      "numero": "02",
+      "principio": "Seguir el camino de la verdad y la lealtad.",
+      "detalle": "Makoto no michi o mamoru koto • Honestidad, palabra y respeto mutuo."
+    },
+    {
+      "numero": "03",
+      "principio": "Cultivar el espíritu de esfuerzo y superación.",
+      "detalle": "Doryoku no seishin o yashinau koto • Constancia ante cada reto."
+    },
+    {
+      "numero": "04",
+      "principio": "Respetar las reglas de etiqueta y cortesía.",
+      "detalle": "Reigi o omonzuru koto • El Karate comienza y termina con respeto."
+    },
+    {
+      "numero": "05",
+      "principio": "Abstenerse de la violencia y el comportamiento impulsivo.",
+      "detalle": "Kekki no yu o imashimuru koto • Autocontrol y serenidad antes que fuerza."
+    }
+  ]
+}
